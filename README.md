@@ -102,10 +102,12 @@
 
 | Project | Description | Technologies |
 |---|---|---|
-| [**WarehouseAPI**](https://github.com/everidiy/WarehouseAPI) | REST API для управления складскими товарами и категориями. | C#, ASP.NET Core, EF Core, PostgreSQL |
 | [**TaskFlowSystem**](https://github.com/everidiy/TaskFlowSystem) | Командный проект: desktop-приложение для управления задачами и Kanban-досками. | C#, WPF, XAML, ASP.NET Core, PostgreSQL |
-| [**Monster App**](https://github.com/everidiy/MonsterEnergyCollectionApp_JustHobby) | Desktop-приложение для учёта и оценки энергетических напитков с локальным хранением данных и REST API запросами. | C#, WPF, ASP.NET Core, SQLite, Dapper |
-| [**Monster Telegram Bot**](https://github.com/everidiy/my_tg_app) | Telegram-приложение с системой монстров, пользовательскими данными и галереей. | C#, ASP.NET Core, SQLite, Telegram API |
+| [**Collection App**](https://github.com/everidiy/MonsterEnergyCollectionApp_JustHobby) | Desktop-приложение для учёта и оценки энергетических напитков с локальным хранением данных для коллекционирования. | C#, WPF, ASP.NET Core, SQLite, Dapper |
+| [**Nexus App**](https://github.com/everidiy/PersonalAdminPanelWithGroups) | Desktop-приложение для автоматического запуска отдельных приложений, или ГРУППЫ приложений, на вашем пк.  | C#, WPF, Process |
+| [**WarehouseAPI**](https://github.com/everidiy/WarehouseAPI) | REST API для управления складскими товарами и категориями. | C#, ASP.NET Core, EF Core, PostgreSQL |
+| [**TetrisWPF**](https://github.com/everidiy/TetrisWPF) / [**ZinlandWPF**](https://github.com/everidiy/ZinlandWPF) | Десктопные игры собственной разработки. | C#, .NET, WPF, XAML |
+| [**FocusUp**](https://github.com/everidiy/Chrome-Extension-FocusUp) | Расширение для Chrome, позволяющее блокировать сайты и оставаться в фокусе. | HTML, CSS, Chrome.js |
 
 ---
 
